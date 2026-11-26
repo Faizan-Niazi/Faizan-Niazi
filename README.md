@@ -1,143 +1,62 @@
-<br/>
-
 <div align="center">
 
-# 🟢 MUHAMMAD FAIZAN KHAN
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=9FEF00&center=true&vCenter=true&width=620&lines=root%40fk-niaziii%3A~%23+.%2Frecon.sh+--target+web;Muhammad+Faizan+Khan+%7C+Kernel+Core+CTF;4th-Sem+Cybersecurity+%40+Air+University+Islamabad" alt="Terminal Banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=800&color=10B981&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=60&lines=Full+Stack+Developer+%26+Security+Researcher+%F0%9F%92%BB;Building+apps+to+understand+them+%F0%9F%94%90;MERN+%26+Flutter+Developer+%F0%9F%93%B1;Understanding+WHY+systems+break+%F0%9F%A7%A0)](https://git.io/typing-svg)
-
-![Visitor Badge](https://komarev.com/ghpvc/?username=Faizan-Niazi&color=10b981&style=flat-square&label=PROFILE+VIEWS)
-[![GitHub followers](https://img.shields.io/github/followers/Faizan-Niazi?label=Followers&style=social)](https://github.com/Faizan-Niazi)
-[![LinkedIn](https://img.shields.io/badge/-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/faizan-khan-748824404)
+[![TryHackMe](https://img.shields.io/badge/THM-40d_Streak-161b22?style=flat-square&logo=tryhackme&logoColor=88CC14)](https://tryhackme.com/)
+[![HTB](https://img.shields.io/badge/HTB-Active_CTF_%26_Rooms-161b22?style=flat-square&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
+[![PortSwigger](https://img.shields.io/badge/PortSwigger-5_Modules-161b22?style=flat-square&logo=burpsuite&logoColor=FF6633)](https://portswigger.net/web-security)
+[![NASCON 2026](https://img.shields.io/badge/NASCON_2026-34_%2F_75-161b22?style=flat-square&logo=hackaday&logoColor=00FF9C)](#)
 
 </div>
 
 ---
 
-## ⚡ About Me
-
-```python
-class Faizan:
-    def __init__(self):
-        self.name        = "Faizan Khan"
-        self.role        = "Full Stack Developer & Penetration Tester"
-        self.location    = "Pakistan"
-        self.focus       = "MERN Stack, Flutter, & Systems Security"
-        self.mindset     = "Understand WHY, not just HOW"
-
-    def current_focus(self):
-        return [
-            "Building high-performance paper-trading engines (CryptoSimulator)",
-            "Web App Exploitation (PortSwigger Academy)",
-            "OSCP & PNPT Certification Roadmaps"
-        ]
-
-    def motto(self):
-        return "Understand WHY, then HOW."
+```console
+┌──(fk-niaziii㉿kali)-[~/profile]
+└─$ cat operator.json
+{
+  "handle": "FK-NIAZIII",
+  "name": "Muhammad Faizan Khan",
+  "ctf_team": "Kernel Core",
+  "degree": "BS Cybersecurity (4th Sem) — Air University Islamabad",
+  "current_grind": [
+    "TryHackMe  → Jr Penetration Tester Path (40+ day streak)",
+    "HackTheBox → Solving CTFs & active/retired boxes",
+    "PortSwigger → 5 Web Security Academy modules cleared"
+  ],
+  "ctf_log": {
+    "NASCON 2026": "34th / 75 teams (Team: Kernel Core)"
+  },
+  "mantra": "Enumerate harder. Let the database fold."
+}
 ```
 
 ---
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=1000&height=100&lines=THE+ARSENAL;DEVELOPMENT+%26+SECURITY+STACKS" width="100%"/>
-</div>
+### `0x01 //` Active Arsenals
 
-<div align="center">
-
-### 💻 Development Stacks
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### 🛡️ Offensive Security Toolkit
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=serverless&logoColor=white)
-![SQLmap](https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge&logo=database&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-### 💾 Database & DevOps
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
+| Repo | Description | Focus |
+| :--- | :--- | :--- |
+| 💀 [**security-writeups**](https://github.com/Faizan-Niazi/security-writeups) | DVWA & PortSwigger lab writeups, custom Burp payloads, WAF bypasses | `SQLi` · `Blind` · `OOB` · `XXE` |
+| ⚡ [**Cheatsheets**](https://github.com/Faizan-Niazi/Cheatsheets) | Battle-tested CTF & OffSec quick-reference commands | `Nmap` · `PrivEsc` · `Shells` · `OSINT` |
 
 ---
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=1000&height=100&lines=PROJECT+SHOWCASE;FEATURED+DEPLOYMENTS" width="100%"/>
-</div>
+### `0x02 //` Loadout & Stack
 
-<div align="center">
-
-| Project | Description | Live Deployment | Source Code |
-| :--- | :--- | :---: | :---: |
-| **🪙 CryptoSimulator** | Premium MERN Virtual Crypto Arena. Dynamic API crawler (399 coins), interactive SVG graphs, JWT security, and persistent JSON local db fallbacks. | [🌐 Live App](https://cryptosimulator.onrender.com) | [💻 GitHub](https://github.com/Faizan-Niazi/CryptoSimulator) |
-| **📅 CatchUp** | Real-time collaborative project sync platform containerized and optimized for cloud services. | [🌐 Live App](https://catchup-x6sy.onrender.com) | [💻 GitHub](https://github.com/Faizan-Niazi/CatchUp) |
-| **⌨️ TypeMaster** | Smart text-processing typing master engine with real-time speed analytics and charting. | — | [💻 GitHub](https://github.com/Faizan-Niazi/TypeMaster-Intelligent-Text-Engine) |
-| **🛡️ Security Writeups** | Pentest labs writeups and exploit development documentations. | — | [💻 GitHub](https://github.com/Faizan-Niazi/security-writeups) |
-
-</div>
+```text
+[ Reconnaissance ]     nmap · gobuster · ffuf · whois · dig
+[ Web & Exploitation ] Burp Suite · sqlmap · custom Intruder payloads
+[ Post-Exploit / OS ]  Kali Linux · Bash · Python · Wireshark · John/Hashcat
+```
 
 ---
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=1000&height=100&lines=MISSION+DASHBOARD;OBJECTIVE+TRACKING" width="100%"/>
-</div>
+### `0x03 //` Telemetry
 
 <div align="center">
 
-| STATUS | OBJECTIVE | PROGRESS |
-| :---: | :--- | :--- |
-| ![Mastered](https://img.shields.io/badge/-DONE-brightgreen?style=flat-square) | **SQL Injection** | `██████████` 100% |
-| ![Active](https://img.shields.io/badge/-ACTIVE-10B981?style=flat-square) | **Authentication** | `███-------` 35% |
-| ![Planned](https://img.shields.io/badge/-NEXT-gray?style=flat-square) | **XSS & Client** | `----------` 0% |
-| ![Learning](https://img.shields.io/badge/-ACTIVE-10B981?style=flat-square) | **THM Jr Path** | `██--------` 25% |
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=1000&height=100&lines=STATS+AND+ACTIVITY;DEVELOPMENT+METRICS" width="100%"/>
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Faizan-Niazi&theme=tokyonight&hide_border=true&ring=10b981&fire=10b981&sideNums=e2e8f0&sideLabels=e2e8f0&dates=10b981" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api?username=Faizan-Niazi&show_icons=true&theme=tokyonight&hide_border=true&icon_color=10b981&title_color=10b981&text_color=e2e8f0&bg_color=161b22" height="170"/>
-
-<br/><br/>
-
-[![Faizan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Faizan-Niazi&bg_color=161b22&color=10b981&line=059669&point=ffffff&area=true&area_color=065f46&hide_border=true&radius=8)](https://github.com/Faizan-Niazi)
-
-<br/>
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Faizan-Niazi&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 🛡️ THE PRINCIPLE
-
-<div align="center">
-
-> *"Becoming valuable in security isn't about collecting certificates.*
-> *It's about developing pattern recognition so sharp you see what others miss.*
-> *Every lab here is one more pattern learned."*
-
----
-
-### 🔗 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizan-khan-748824404)
-[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faizan-Niazi)
+<img src="https://github-readme-stats.vercel.app/api?username=Faizan-Niazi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9FEF00&icon_color=9FEF00" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faizan-Niazi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9FEF00" height="150" />
 
 </div>
